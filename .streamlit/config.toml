@@ -1,0 +1,4 @@
+[client]
+# Hide the "Deploy" button while keeping the (⋮) menu with viewer actions
+# (Rerun, Settings, Print, About). Use "minimal" to remove the menu entirely.
+toolbarMode = "viewer"
